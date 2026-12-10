@@ -1,0 +1,38 @@
+{
+  "name": "ExpatCalc.ch Swiss Expat Federal Statutory Thresholds & 26-Canton eTax Reference",
+  "canonicalUrl": "https://expatcalc.ch/swiss-expat-statutory-dataset.json",
+  "sourceSite": "https://expatcalc.ch/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attributionRequired": "Source: ExpatCalc.ch (https://expatcalc.ch/)",
+  "updated": "2026-12-10",
+  "statutoryThresholds": {
+    "ahvIvEoEmployeePct": 5.3,
+    "alvEmployeePct": 1.1,
+    "alvAnnualCeilingChf": 148200,
+    "mandatoryNovGrossChf": 120000,
+    "novRequestDeadline": "March 31 (non-extendable Verwirkungsfrist)",
+    "pillar3aEmployeeCapChf": 7258,
+    "pillar3aDeadline": "December 31",
+    "krankenkasseAdultFranchisesChf": [
+      300,
+      2500
+    ],
+    "krankenkasseCopayPct": 10,
+    "krankenkasseCopayCapChf": 700,
+    "krankenkasseSwitchDeadline": "November 30 (receipt date)",
+    "mietkautionMaxMonthsOr257e": 3,
+    "landlordRentToIncomeRulePct": 33.3,
+    "naturalizationFederalYears": 10,
+    "earlyPermitCYears": 5
+  },
+  "calculators": {
+    "en": "https://expatcalc.ch/calculators/",
+    "deCH": "https://expatcalc.ch/de/",
+    "frCH": "https://expatcalc.ch/fr/",
+    "scenarios": "https://expatcalc.ch/scenarios/",
+    "municipalities": "https://expatcalc.ch/municipalities/",
+    "cantons26": "https://expatcalc.ch/cantons/",
+    "embedWidgets": "https://expatcalc.ch/embed/",
+    "llmsTxt": "https://expatcalc.ch/llms.txt"
+  }
+}
